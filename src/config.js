@@ -1,5 +1,5 @@
 // Everything comes from .env: change VITE_API_URL and rebuild, nothing else to touch.
-export const API_URL = (import.meta.env.VITE_API_URL || 'http://178.32.86.49:25568').replace(/\/$/, '')
+export const API_URL = (import.meta.env.VITE_API_URL || 'https://raptor-api-proxy.ton-pseudo.workers.dev').replace(/\/$/, '')
 export const CLIENT_ID = import.meta.env.VITE_DISCORD_CLIENT_ID || ''
 export const REDIRECT_URI = import.meta.env.VITE_REDIRECT_URI ||
   (import.meta.env.PROD ? 'https://cryptowave2-0.github.io/Raptor-Panel/' : location.origin + location.pathname)
